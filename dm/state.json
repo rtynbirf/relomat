@@ -1,0 +1,23 @@
+{
+  "spec": "pentad-v1",
+  "state": "РАЗЛИЧИТЬ",
+  "chain": {
+    "ok": true,
+    "n": 1,
+    "head": "13e9b42c3aca1a97"
+  },
+  "flags": [],
+  "open_gaps": [],
+  "independent_groups": 0,
+  "sources": {},
+  "weights": {},
+  "history_tail": [
+    {
+      "n": 1,
+      "state": "РАЗЛИЧИТЬ",
+      "event": "наблюдение"
+    }
+  ],
+  "notes": [],
+  "ts": "2026-11-29T20:19:13Z"
+}
